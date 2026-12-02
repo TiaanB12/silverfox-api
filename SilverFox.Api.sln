@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SilverFox.Api", "SilverFox.Api\SilverFox.Api.csproj", "{F53AA29D-7D1A-4674-A758-7794E3596264}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F53AA29D-7D1A-4674-A758-7794E3596264}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F53AA29D-7D1A-4674-A758-7794E3596264}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F53AA29D-7D1A-4674-A758-7794E3596264}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F53AA29D-7D1A-4674-A758-7794E3596264}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A9123BBC-A27F-4577-81CB-69A7ED27FEB6}
+	EndGlobalSection
+EndGlobal
