@@ -33,7 +33,11 @@ builder.Services.AddSwaggerGen(c =>
 builder.Services.AddDbContext<SilverFoxContext>(options =>
     options.UseSqlServer(
         builder.Configuration.GetConnectionString("SilverFox"),
-        sql => sql.UseCompatibilityLevel(120)));
+        sql => sql
+            .UseCompatibilityLevel(120)
+            // Online, a free Azure SQL database "sleeps" when nobody uses it. This keeps
+            // retrying for a short while instead of failing while it wakes up.
+            .EnableRetryOnFailure(maxRetryCount: 6, maxRetryDelay: TimeSpan.FromSeconds(10), errorNumbersToAdd: null)));
 
 // Staff logins: after logging in, the dashboard gets a token that lasts 12 hours (a shift).
 builder.Services
